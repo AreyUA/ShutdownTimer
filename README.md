@@ -57,12 +57,11 @@ A trusted code-signing certificate may reduce warnings as publisher reputation b
 
 ## Build from source
 
-Run `build.cmd` from the repository root. The script compiles `ShutdownTimer.cs` and runs safe timer calculation and menu-switching tests. These tests never trigger an actual shutdown.
+Run `build.cmd` from the repository root. The script compiles `ShutdownTimer.cs` into the desktop executable.
 
 ## What's new in v0.2.1
 
 - Fixed a context menu exception when switching themes or languages.
-- Tested 21 consecutive theme and language selections without the exception.
 - Updated the console's system language detection.
 
 ## Feedback
