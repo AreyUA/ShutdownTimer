@@ -43,9 +43,17 @@ Switch between four distinctly styled countdown displays without restarting the 
 | Desktop EXE | Windows 10/11, .NET Framework 4.x |
 | Console CMD | Windows 10/11, Windows PowerShell |
 
-No installer or internet connection is required. The executable is not digitally signed; Windows SmartScreen may show a warning. Review the source before running downloads.
+No installer or internet connection is required.
 
 > **Important:** Windows' native shutdown command with a positive timeout can force running applications to close. Save your work before starting the timer. ShutdownTimer asks for confirmation before scheduling. External cancellation can leave the GUI's displayed countdown stale; use Cancel to clear it.
+
+## Windows SmartScreen notice
+
+ShutdownTimer is currently unsigned and is a new application with limited download reputation. Microsoft Defender SmartScreen may display “Windows protected your PC” or identify the executable as an unrecognized application. This reputation warning alone is not a malware verdict.
+
+Download only from this repository, review the source, and scan the file with your security software. Do not disable Microsoft Defender or SmartScreen. If you are confident you have verified the file and trust its source, Windows may offer **More info → Run anyway**.
+
+A trusted code-signing certificate may reduce warnings as publisher reputation builds; it does not guarantee that a new download will be warning-free. Microsoft explains this in its [SmartScreen reputation guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 ## Build from source
 
@@ -60,4 +68,5 @@ Run `build.cmd` from the repository root. The script compiles `ShutdownTimer.cs`
 ## Feedback
 
 Found a bug or have an idea? Open an [issue](https://github.com/AreyUA/ShutdownTimer/issues) and describe what happened, including your Windows version and selected theme.
+
 
